@@ -5,8 +5,23 @@ artifacts:
   agentic-access/amazon-privatelink-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-privatelink-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/amazon-privatelink-authentication.yml:
     method: derived
+    evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  changelog/amazon-privatelink-changelog.yml:
+    method: searched
+    evidence: declared in the artifact
+  cli/amazon-privatelink-cli.yml:
+    method: searched
     evidence: declared in the artifact
   collections/amazon-privatelink-endpoint-connections-api.opencollection.json:
     method: derived
@@ -32,6 +47,24 @@ artifacts:
   collections/amazon-privatelink-vpc-endpoints-api.postman_collection.json:
     method: derived
     evidence: openapi/amazon-privatelink-vpc-endpoints-api
+  compliance/amazon-privatelink-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-privatelink-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-privatelink-conventions.yml:
+    method: searched
+    evidence: declared in the artifact
+  data-model/amazon-privatelink-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-privatelink-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-privatelink-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/amazon-privatelink-accept-vpc-endpoint-connections-request-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -92,6 +125,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-privatelink-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -212,7 +248,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -281,6 +317,18 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  llms/amazon-privatelink-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-privatelink-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-privatelink-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-privatelink-endpoint-connections-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -293,6 +341,12 @@ artifacts:
   openapi/amazon-privatelink-vpc-endpoints-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  packages/amazon-privatelink-packages.yml:
+    method: unknown
+    evidence: no authorship recorded
+  patterns/amazon-privatelink-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-privatelink-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -309,9 +363,12 @@ artifacts:
     method: derived
     evidence: openapi/amazon-privatelink-vpc-endpoints-api
   rate-limits/amazon-privatelink-rate-limits.yml:
-    method: generated
+    method: searched
     evidence: declared in the artifact
   rules/amazon-privatelink-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-privatelink-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-privatelink-spectral-rules.yml:
@@ -329,6 +386,24 @@ artifacts:
   sla/amazon-privatelink-sla.yml:
     method: generated
     evidence: declared in the artifact
+  terms/amazon-privatelink-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-privatelink-vendors.yml:
+    method: unknown
+    evidence: no authorship recorded
   vocabulary/amazon-privatelink-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-privatelink-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-privatelink-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-privatelink-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-privatelink-well-known.yml:
     method: unknown
     evidence: no authorship recorded

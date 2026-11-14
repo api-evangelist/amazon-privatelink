@@ -25,12 +25,13 @@ accessModel:
   try_now: false
   public: false
   label: Paid
-  confidence: medium
+  confidence: high
   source:
   - plans
   - authentication
+  - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
 tags:
@@ -50,97 +51,54 @@ tags_raw:
 - Zero Trust
 - Endpoint Services
 created: '2026-03-16'
-modified: '2026-09-16'
-apis:
-- aid: amazon-privatelink:amazon-privatelink-endpoint-connections-api
-  name: Amazon PrivateLink Endpoint Connections API
-  description: Endpoint connection management
-  humanURL: https://aws.amazon.com/privatelink/
-  baseURL: https://ec2.amazonaws.com
-  tags:
-  - Endpoint Connections
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-privatelink-endpoint-connections-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/vpc/latest/privatelink/what-is-privatelink.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/privatelink/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/privatelink/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/privatelink/faqs/
-  - type: Authentication
-    url: https://docs.aws.amazon.com/general/latest/gr/signature-version-4.html
-  - type: RateLimits
-    url: https://docs.aws.amazon.com/vpc/latest/privatelink/privatelink-quotas.html
-- aid: amazon-privatelink:amazon-privatelink-endpoint-services-api
-  name: Amazon PrivateLink Endpoint Services API
-  description: VPC endpoint services (provider side)
-  humanURL: https://aws.amazon.com/privatelink/
-  baseURL: https://ec2.amazonaws.com
-  tags:
-  - Endpoint Services
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-privatelink-endpoint-services-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/vpc/latest/privatelink/what-is-privatelink.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/privatelink/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/privatelink/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/privatelink/faqs/
-  - type: Authentication
-    url: https://docs.aws.amazon.com/general/latest/gr/signature-version-4.html
-  - type: RateLimits
-    url: https://docs.aws.amazon.com/vpc/latest/privatelink/privatelink-quotas.html
-- aid: amazon-privatelink:amazon-privatelink-principals-api
-  name: Amazon PrivateLink Principals API
-  description: Endpoint service principal management
-  humanURL: https://aws.amazon.com/privatelink/
-  baseURL: https://ec2.amazonaws.com
-  tags:
-  - Principals
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-privatelink-principals-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/vpc/latest/privatelink/what-is-privatelink.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/privatelink/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/privatelink/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/privatelink/faqs/
-  - type: Authentication
-    url: https://docs.aws.amazon.com/general/latest/gr/signature-version-4.html
-  - type: RateLimits
-    url: https://docs.aws.amazon.com/vpc/latest/privatelink/privatelink-quotas.html
-- aid: amazon-privatelink:amazon-privatelink-vpc-endpoints-api
-  name: Amazon PrivateLink VPC Endpoints API
-  description: VPC endpoints (consumer side)
-  humanURL: https://aws.amazon.com/privatelink/
-  baseURL: https://ec2.amazonaws.com
-  tags:
-  - VPC Endpoints
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-privatelink-vpc-endpoints-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/vpc/latest/privatelink/what-is-privatelink.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/privatelink/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/privatelink/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/privatelink/faqs/
-  - type: Authentication
-    url: https://docs.aws.amazon.com/general/latest/gr/signature-version-4.html
-  - type: RateLimits
-    url: https://docs.aws.amazon.com/vpc/latest/privatelink/privatelink-quotas.html
+modified: '2026-11-11'
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+  url: https://apievangelist.com
 common:
+- type: Spectral
+  url: rules/amazon-privatelink-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-privatelink-rules.yml
+- type: Spectral
+  url: rules/amazon-privatelink-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-privatelink-vocabulary.yml
+- type: DataModel
+  url: data-model/amazon-privatelink-data-model.yml
+- type: CLI
+  url: cli/amazon-privatelink-cli.yml
+- type: ChangeLog
+  url: changelog/amazon-privatelink-changelog.yml
+- type: Idempotency
+  url: conventions/amazon-privatelink-conventions.yml
+- type: Conventions
+  url: conventions/amazon-privatelink-conventions.yml
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: ErrorCatalog
+  url: errors/amazon-privatelink-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-privatelink-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-privatelink-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-privatelink-security.txt
+- type: WellKnown
+  url: well-known/amazon-privatelink-well-known.yml
+- type: Hosts
+  url: hosts/amazon-privatelink-hosts.yml
+- type: Vendors
+  url: vendors/amazon-privatelink-vendors.yml
+- type: SignUp
+  url: https://signin.aws.amazon.com/signup?request_type=builderId
+- type: Security
+  url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: GettingStarted
+  url: https://docs.aws.amazon.com/vpc/latest/privatelink/getting-started.html
 - type: Plans
   url: plans/amazon-privatelink-plans-pricing.yml
 - type: RateLimits
@@ -345,6 +303,123 @@ common:
   url: examples/amazon-privatelink-vpc-endpoint-example.json
 - type: Integrations
   url: https://aws.amazon.com/marketplace/
+- type: UsageTerms
+  url: terms/amazon-privatelink-terms-of-service.yml
+- type: Attestations
+  url: compliance/amazon-privatelink-compliance.yml
+- type: Eligibility
+  url: eligibility/amazon-privatelink-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/amazon-privatelink-ai-preferences.yml
+apis:
+- aid: amazon-privatelink:amazon-privatelink-endpoint-connections-api
+  name: Amazon PrivateLink Endpoint Connections API
+  description: Endpoint connection management
+  humanURL: https://aws.amazon.com/privatelink/
+  baseURL: https://ec2.amazonaws.com
+  tags:
+  - Endpoint Connections
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-privatelink-endpoint-connections-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/vpc/latest/privatelink/what-is-privatelink.html
+  - type: Pricing
+    url: https://aws.amazon.com/privatelink/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/privatelink/faqs/
+  - type: Authentication
+    url: https://docs.aws.amazon.com/general/latest/gr/signature-version-4.html
+  - type: RateLimits
+    url: https://docs.aws.amazon.com/vpc/latest/privatelink/privatelink-quotas.html
+  - type: JSONSchema
+    url: json-schema/amazon-privatelink-accept-vpc-endpoint-connections-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-privatelink-reject-vpc-endpoint-connections-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-privatelink-describe-vpc-endpoint-connections-result-schema.json
+- aid: amazon-privatelink:amazon-privatelink-endpoint-services-api
+  name: Amazon PrivateLink Endpoint Services API
+  description: VPC endpoint services (provider side)
+  humanURL: https://aws.amazon.com/privatelink/
+  baseURL: https://ec2.amazonaws.com
+  tags:
+  - Endpoint Services
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-privatelink-endpoint-services-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/vpc/latest/privatelink/what-is-privatelink.html
+  - type: Pricing
+    url: https://aws.amazon.com/privatelink/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/privatelink/faqs/
+  - type: Authentication
+    url: https://docs.aws.amazon.com/general/latest/gr/signature-version-4.html
+  - type: RateLimits
+    url: https://docs.aws.amazon.com/vpc/latest/privatelink/privatelink-quotas.html
+  - type: JSONSchema
+    url: json-schema/amazon-privatelink-create-vpc-endpoint-service-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-privatelink-describe-vpc-endpoint-services-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-privatelink-modify-vpc-endpoint-service-configuration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-privatelink-delete-vpc-endpoint-service-configurations-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-privatelink-create-vpc-endpoint-service-configuration-result-schema.json
+- aid: amazon-privatelink:amazon-privatelink-principals-api
+  name: Amazon PrivateLink Principals API
+  description: Endpoint service principal management
+  humanURL: https://aws.amazon.com/privatelink/
+  baseURL: https://ec2.amazonaws.com
+  tags:
+  - Principals
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-privatelink-principals-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/vpc/latest/privatelink/what-is-privatelink.html
+  - type: Pricing
+    url: https://aws.amazon.com/privatelink/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/privatelink/faqs/
+  - type: Authentication
+    url: https://docs.aws.amazon.com/general/latest/gr/signature-version-4.html
+  - type: RateLimits
+    url: https://docs.aws.amazon.com/vpc/latest/privatelink/privatelink-quotas.html
+  - type: JSONSchema
+    url: json-schema/amazon-privatelink-modify-vpc-endpoint-service-permissions-request-schema.json
+- aid: amazon-privatelink:amazon-privatelink-vpc-endpoints-api
+  name: Amazon PrivateLink VPC Endpoints API
+  description: VPC endpoints (consumer side)
+  humanURL: https://aws.amazon.com/privatelink/
+  baseURL: https://ec2.amazonaws.com
+  tags:
+  - VPC Endpoints
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-privatelink-vpc-endpoints-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/vpc/latest/privatelink/what-is-privatelink.html
+  - type: Pricing
+    url: https://aws.amazon.com/privatelink/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/privatelink/faqs/
+  - type: Authentication
+    url: https://docs.aws.amazon.com/general/latest/gr/signature-version-4.html
+  - type: RateLimits
+    url: https://docs.aws.amazon.com/vpc/latest/privatelink/privatelink-quotas.html
+  - type: JSONSchema
+    url: json-schema/amazon-privatelink-create-vpc-endpoint-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-privatelink-modify-vpc-endpoint-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-privatelink-delete-vpc-endpoints-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-privatelink-describe-vpc-endpoints-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-privatelink-create-vpc-endpoint-result-schema.json
 integrations:
 - name: Sign in
 - name: Agent Mode
@@ -355,10 +430,11 @@ integrations:
 - name: Become a Channel Partner
 - name: Sell in AWS Marketplace
 - name: Manage Your Account
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
-  url: https://apievangelist.com
 include: []
 x-parent: amazon-web-services
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 5
+  pass: local-v6
