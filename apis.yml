@@ -1,3 +1,4 @@
+aid: amazon-privatelink
 name: Amazon PrivateLink
 description: AWS PrivateLink provides private connectivity between virtual private clouds (VPCs), AWS
   services, and your on-premises networks without exposing your traffic to the public internet. It makes
@@ -31,7 +32,7 @@ accessModel:
   - authentication
   - rate-limits
   - security
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
 tags:
